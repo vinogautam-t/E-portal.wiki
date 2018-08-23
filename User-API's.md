@@ -1,7 +1,7 @@
 Common Error:
 {"status":"error","msg":"Invalid method"}
 
-![](https://e-portal-api-vinogautam.c9users.io/img/users.png)
+![](https://e-portal-api-vinogautam.c9users.io/img/users.PNG)
 
 ##  1) POST: https://e-portal-api-vinogautam.c9users.io?action=login 
 data:
