@@ -15,27 +15,42 @@ O/p:
 {"status":"error","msg":"Invalid credentials"}
 ***
 
-##  2) POST: https://e-portal-api-vinogautam.c9users.io?action=users
+##  2) GET: https://e-portal-api-vinogautam.c9users.io?action=users
 
-
-2A) data:
-
-{"username": "xxxx", "password": "pppp"}
 
 O/p:
 
-{"status":"success","data":{"id":n, "username": "user", email: "email", "firstname": "FN", "lastname": "N"}
+{"status":"success","data":[{"id":n, "username": "user", email: "email", "firstname": "FN", "lastname": "N"}]}
 
-{"status":"error","msg":"Invalid credentials"}
 ***
 
-##  2) POST: https://e-portal-api-vinogautam.c9users.io?action=user_action
-data:
+##  3) POST: https://e-portal-api-vinogautam.c9users.io?action=user_action
+### A) Add 
 
-{"username": "xxxx", "password": "pppp"}
+Add post param with handle = add
+
+{"handle":"add", "username": "user", email: "email", "firstname": "FN", "lastname": "N", "password": "pppp"}
 
 O/p:
 
-{"status":"success","data":{"id":n, "username": "user", email: "email", "firstname": "FN", "lastname": "N"}
+{"status":"success","data":1}
+***
+### A) Add 
 
-{"status":"error","msg":"Invalid credentials"}
+Add post param with handle = edit
+
+{"handle":"edit", "username": "user", email: "email", "firstname": "FN", "lastname": "N", "password": "pppp", "id": n}
+
+O/p:
+
+{"status":"success","data":1}
+***
+### C) Delete
+
+Add post param with handle = delete
+
+{"handle":"delete", "id": 1}
+
+O/p:
+
+{"status":"success","data":1}
