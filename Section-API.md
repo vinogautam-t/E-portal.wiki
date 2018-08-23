@@ -12,7 +12,7 @@ O/p:
 
 ***
 
-##  3) POST: https://e-portal-api-vinogautam.c9users.io?action=section_action
+##  2) POST: https://e-portal-api-vinogautam.c9users.io?action=section_action
 ### A) Add 
 
 Add post param with handle = add
