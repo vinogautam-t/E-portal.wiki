@@ -10,7 +10,7 @@ data:
 
 O/p:
 
-{"status":"success","data":{"id":n, "username": "user", email: "email", "firstname": "FN", "lastname": "N"}}
+{"status":"success","data":{"id":n, "username": "user", "email": "email", "firstname": "FN", "lastname": "N"}}
 
 {"status":"error","msg":"Invalid credentials"}
 ***
