@@ -35,7 +35,7 @@ O/p:
 
 {"status":"success","data":1}
 ***
-### A) Add 
+### B) Add 
 
 Add post param with handle = edit
 
