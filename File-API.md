@@ -53,3 +53,8 @@ O/p:
 
 {"status":"success"}
 ***
+
+##  2) GET: https://e-portal-api-vinogautam.c9users.io?action=register_report
+
+
+***
