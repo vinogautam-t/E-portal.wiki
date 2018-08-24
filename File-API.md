@@ -17,7 +17,7 @@ O/p:
 {"status":"error","msg":"Invalid credentials"}
 ***
 
-##  2) GET: https://e-portal-api-vinogautam.c9users.io?action=registers&id=1
+##  2) GET: https://e-portal-api-vinogautam.c9users.io?action=dashboard_files&id=1
 
 
 ***
