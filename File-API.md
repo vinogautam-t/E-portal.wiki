@@ -3,7 +3,7 @@ Common Error:
 {"status":"error","msg":"Invalid method"}
 
 ![](https://e-portal-api-vinogautam.c9users.io/img/registry.PNG)
-![](https://e-portal-api-vinogautam.c9users.io/img/registry_details.PNG)
+![](https://e-portal-api-vinogautam.c9users.io/img/registrydetails.PNG)
 
 ##  1) POST: https://e-portal-api-vinogautam.c9users.io?action=create_file
 data:
@@ -17,42 +17,39 @@ O/p:
 {"status":"error","msg":"Invalid credentials"}
 ***
 
-##  2) GET: https://e-portal-api-vinogautam.c9users.io?action=users
+##  2) GET: https://e-portal-api-vinogautam.c9users.io?action=registers&id=1
 
-
-O/p:
-
-{"status":"success","data":[{"id":n, "username": "user", "email": "email", "firstname": "FN", "lastname": "N"}]}
 
 ***
 
-##  3) POST: https://e-portal-api-vinogautam.c9users.io?action=user_action
-### A) Add 
+##  3) POST: https://e-portal-api-vinogautam.c9users.io?action=move_to_csr
 
 Add post param with handle = add
 
-{"handle":"add", "username": "user", email: "email", "firstname": "FN", "lastname": "N", "password": "pppp"}
+{"notes": "Nfg fgdfgd", "updated_by":1, "id": 1}
 
 O/p:
 
-{"status":"success","data":1}
+{"status":"success"}
 ***
-### B) Add 
+##  4) POST: https://e-portal-api-vinogautam.c9users.io?action=(dr_confirmed/csr_confirmed/csr_rejected/dr_rejected/)
 
-Add post param with handle = edit
+Add post param with handle = add
 
-{"handle":"edit", "username": "user", email: "email", "firstname": "FN", "lastname": "N", "password": "pppp", "id": n}
+{"updated_by":1, "id": 1}
 
 O/p:
 
-{"status":"success","data":1}
+{"status":"success"}
 ***
-### C) Delete
 
-Add post param with handle = delete
+##  4) POST: https://e-portal-api-vinogautam.c9users.io?action=move_to_record_room
 
-{"handle":"delete", "id": 1}
+Add post param with handle = add
+
+{"updated_by":1, "id": 1, "expiry": "YYYY-MM-DD"}
 
 O/p:
 
-{"status":"success","data":1}
+{"status":"success"}
+***
