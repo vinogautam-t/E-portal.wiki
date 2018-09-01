@@ -58,5 +58,5 @@ O/p:
 
 ##  6) GET: https://e-portal-api-vinogautam.c9users.io/?action=single_register&id=1
 
-##  7) GET: https://e-portal-api-vinogautam.c9users.io/?action=record_room_reportr
+##  7) GET: https://e-portal-api-vinogautam.c9users.io/?action=record_room_report
 ***
