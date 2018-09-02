@@ -42,6 +42,16 @@ O/p:
 
 {"status":"success"}
 ***
+##  4) POST: https://e-portal-api-vinogautam.c9users.io?action=upload_order_copy
+
+Add post param with handle = add
+
+{"updated_by":1, "id": 1, files: [{"name": "file1.png", "encode_data": "encode_data"}]}
+
+O/p:
+
+{"status":"success"}
+***
 
 ##  4) POST: https://e-portal-api-vinogautam.c9users.io?action=move_to_record_room
 
